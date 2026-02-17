@@ -1,0 +1,12 @@
+{
+  "name": "custom-node-server",
+  "version": "1.0.0",
+  "description": "Simple Node.js server ready for custom domain hosting",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
